@@ -72,7 +72,7 @@ Before submitting your contribution, make sure to run static analysis build and 
 mvn clean install checkstyle:check findbugs:check
 ```
 
-## Getting ready to submit pull requests
+## How to submit pull requests
 ### Contribution License Agreement
 If this is the first time you contribute to a Eclipse Foundation project, make sure you follow the steps described in [Contributing to Eclipse Collections](CONTRIBUTING.md#contributor-license-agreement) to sign CLA.
 
@@ -80,5 +80,8 @@ If this is the first time you contribute to a Eclipse Foundation project, make s
 * Make sure your commit message is concise and readable. Use GitHub issue name and # when relevant.
 * Stash your commits into a single commit unless there was a separate instruction from a project committer to submit multiple commits.
 
-Now that you're ready, submit your pull-request and wait for committer's feedback. Thanks for your contribution to the Eclipse Collections project!!
+### Submit pull-request
+Now that you're ready, submit your pull-request. Pull-request will invoke CLA check and also travis CI build. Please make sure they pass. Once the check passes, wait for committer's feedback. 
+
+Thanks for your contribution to the Eclipse Collections project!!
 
