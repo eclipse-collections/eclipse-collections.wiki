@@ -8,4 +8,4 @@ Eclipse Collections started off as an open source project on GitHub called [GS C
 * [[Project Roadmap|Roadmap]]
 * [Release Notes](https://github.com/eclipse/eclipse-collections/tags)
 * [How To Contribute](CONTRIBUTING.md)
-* [Developers Guide](DevelopersGuide)
+* [[Developers Guide|Eclipse-Collections-Developers-Guide]]
