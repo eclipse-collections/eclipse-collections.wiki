@@ -81,7 +81,7 @@ If this is the first time you contribute to a Eclipse Foundation project, make s
 * Stash your commits into a single commit unless there was a separate instruction from a project committer to submit multiple commits.
 
 ### Submit pull-request
-Now that you're ready, submit your pull-request. Pull-request will invoke CLA check and also travis CI build. Please make sure they pass. Once the check passes, wait for committer's feedback. 
+Now that you're ready, submit your pull-request. Pull-request will invoke CLA check and also [travis CI build](https://travis-ci.org/eclipse/eclipse-collections). Please make sure the check passes. Once the check passes, wait for the committer's feedback. If your pull-request looks good, the committer will merge your contribution.
 
 Thanks for your contribution to the Eclipse Collections project!!
 
