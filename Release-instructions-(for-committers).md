@@ -1,6 +1,3 @@
-Release builds
---------------
-
 Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Hudson release build.
 
 The release workflow involves running 3 Hudson builds.
