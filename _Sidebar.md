@@ -2,4 +2,4 @@
 - [[Conference talks and meetups]]
 - [[Articles]]
 - [[Roadmap]]
-- [[Release builds (for committers)]]
+- [[Release instructions (for committers)]]
