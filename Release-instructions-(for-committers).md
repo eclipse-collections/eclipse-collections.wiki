@@ -1,20 +1,21 @@
 Release builds
------------------------
-As described in [contribution guide](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md), Eclipse Collections project follows [Semantic Versioning](http://semver.org/). For each release, you should not need to touch version numbers in pom files manually. This is taken care of by Hudson release build.
+--------------
 
-Below are the 3 builds committers would run as part of release workflow. 
+Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Hudson release build.
 
-### Major/minor release
+The release workflow involves running 3 Hudson builds.
+
+### Regular release from master
 
 ##### Hudson Build: [release](https://hudson.eclipse.org/collections/job/release/)
 
 ###### Parameters 
 
-NEW_VERSION: Version number for this release. e.g. 7.0.0, 7.1.0
+`NEW_VERSION`: The version number for this release, e.g. `7.0.0`, `7.1.0`
 
-This build will invoke the steps below internally (assuming NEW_VERSION="7.1.0").
+This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.1.0`).
 
-1. Checkout master branch from GitHub.
+1. Clone master from GitHub.
 2. Update version# in pom files (e.g. from "7.1.0-SNAPSHOT" to "7.1.0").
 3. Commit and push version# changes, create a tag "7.1.0".
 4. Invoke [deploy](https://hudson.eclipse.org/collections/job/deploy/) build for tag "7.1.0".
