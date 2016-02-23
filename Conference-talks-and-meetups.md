@@ -11,5 +11,5 @@ Before 2016, all talks covered GS Collections rather than Eclipse Collections. T
 * Craig Motlin was interviewed on InfoQ about the Origins and Benefits of GS Collections. [[video](http://www.infoq.com/interviews/motlin-GS-collections)]
 
 ### 2012
-* Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](http://qconnewyork.com/2012/qcon-nyc-2012/speaker/Mohammad%2BRezaei.html)] [[slides](http://qconnewyork.com/2012/dl/qcon-newyork-2012/slides/MohammadRezaei-Fine%20Grained%20Coordinated%20Parallelism.pdf)]
-* Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design. [[info](http://wiki.jvmlangsummit.com/Java_Collections_Framework_Design)] [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
+* Mohammad Rezaei presented at QCon New York 2012 on Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](https://qconnewyork.com/ny2015/ny2015/speakers/mohammad-rezaei.html)]
+* Donald Raab chaired a workshop at the 2012 JVM Language Summit on Java Collections Framework design. [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
