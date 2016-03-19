@@ -1,4 +1,8 @@
 Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
+
+### 2016
+* Donald Raab and Kristen O'Leary conducted a tutorial at EclipseCon North America 2016 on Eclipse Collections Kata - a fun way to learn the feature-rich collections framework. [[slides](https://www.eclipsecon.org/na2016/sites/default/files/slides/Eclipse_Collections_Mini_Kata.pdf)] [[pet kata code](https://github.com/eclipse/eclipse-collections-kata/tree/master/pet-kata)]
+* Nikhil Nanivadekar presented at Utah Java Users Group on Eclipse Collections - An Inside Look. [[slides](http://www.goldmansachs.com/gs-collections/documents/UJUG_2016.pptx)]
  
 ### 2015
 * Hiroshi Ito presented at Java Day Tokyo 2015 on How Goldman Sachs works with Java. [[video (in Japanese)](https://youtu.be/e8FSqJv1htU)]
