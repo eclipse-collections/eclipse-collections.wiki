@@ -1,7 +1,7 @@
 Eclipse Collections 7.0
 -----------------------
 
-**Target: January 2016**
+**Target: January 2016** => [Released](https://projects.eclipse.org/projects/technology.collections/reviews/7.0.0-release-review)
 
 The initial release of Eclipse Collections. We're starting the version number at 7.0 since it's functionally equivalent to [GS Collections 7.0](https://github.com/goldmansachs/gs-collections/releases/tag/7.0.0) after migrating the project to the Eclipse Foundation.
 
@@ -15,7 +15,7 @@ The initial release of Eclipse Collections. We're starting the version number at
 Eclipse Collections 7.1
 -----------------------
 
-**Target: February 2016**
+**Target: April 2016**
 
 Make minor updates for OSS community engagement. 
 
