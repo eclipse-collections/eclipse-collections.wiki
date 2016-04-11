@@ -15,7 +15,7 @@ The initial release of Eclipse Collections. We're starting the version number at
 Eclipse Collections 7.1
 -----------------------
 
-**Target: April 2016**
+**Target: April 2016** => [Released](https://projects.eclipse.org/projects/technology.collections/reviews/7.1.0-release-review)
 
 Make minor updates for OSS community engagement. 
 
