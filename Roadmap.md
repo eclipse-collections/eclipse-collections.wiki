@@ -1,3 +1,33 @@
+Eclipse Collections 8.0
+-----------------------
+
+**Target: August 2016**
+
+Leverage features of Java 8. Eclipse Collections already uses Java 8 in test modules, but the main library targets Java 5 bytecode. By dropping support for older versions of Java, Eclipse Collections can benefit from new features and better integrate with the standard libraries.
+
+* Make Eclipse Collections [functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/lang/FunctionalInterface.html) extend [Java 8 functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html)
+* Create our own Streams and override the `stream()` method for better performance
+* Add new API methods that return `Optional`
+* Change our `SortedSet` and `SortedMap` implementations to additionally implement `NavigableSet` and `NavigableMap` respectively
+* Use default methods to reduce lines of code and jar size
+
+**Schedule Plan:**
+* Early July: 8.0 Milestone 1
+* Late July: 8.0 Milestone 2
+* Mid August: 8.0 Release Candidate
+* Late August: 8.0 Release
+
+Eclipse Collections 7.1
+-----------------------
+
+**Target: April 2016** => [Released](https://projects.eclipse.org/projects/technology.collections/reviews/7.1.0-release-review)
+
+Make minor updates for OSS community engagement. 
+
+* Migrate the GS Collections Kata to the Eclipse Collections Kata.
+* Provide instruction on migration from GS Collections to Eclipse Collections.
+* Update Eclipse project files.
+
 Eclipse Collections 7.0
 -----------------------
 
@@ -11,25 +41,3 @@ The initial release of Eclipse Collections. We're starting the version number at
 * Update author information, README.md, and any other strings which refer to GS Collections.
 * Update README.md contents to be in line with Eclipse Collections.
 * Configure git settings.
-
-Eclipse Collections 7.1
------------------------
-
-**Target: April 2016** => [Released](https://projects.eclipse.org/projects/technology.collections/reviews/7.1.0-release-review)
-
-Make minor updates for OSS community engagement. 
-
-* Migrate the GS Collections Kata to the Eclipse Collections Kata.
-* Provide instruction on migration from GS Collections to Eclipse Collections.
-* Update Eclipse project files.
-
-Eclipse Collections 8.0
------------------------
-
-Leverage features of Java 8. Eclipse Collections already uses Java 8 in test modules, but the main library targets Java 5 bytecode. By dropping support for older versions of Java, Eclipse Collections can benefit from new features and better integrate with the standard libraries.
-
-* Make Eclipse Collections [functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/lang/FunctionalInterface.html) extend [Java 8 functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html)
-* Create our own Streams and override the `stream()` method for better performance
-* Add new API methods that return `Optional`
-* Change our `SortedSet` and `SortedMap` implementations to additionally implement `NavigableSet` and `NavigableMap` respectively
-* Use default methods to reduce lines of code and jar size
