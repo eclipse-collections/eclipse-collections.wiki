@@ -12,7 +12,7 @@ Leverage features of Java 8. Eclipse Collections already uses Java 8 in test mod
 * Use default methods to reduce lines of code and jar size
 
 **Schedule Plan:**
-* Early July: 8.0 Milestone 1
+* Early July: 8.0 Milestone 1 => [Released](https://github.com/eclipse/eclipse-collections/releases/tag/8.0.0-M1)
 * Late July: 8.0 Milestone 2
 * Mid August: 8.0 Release Candidate
 * Late August: 8.0 Release
