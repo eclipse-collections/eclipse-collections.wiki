@@ -6,9 +6,9 @@ Eclipse Collections 8.0
 Leverage features of Java 8. Eclipse Collections already uses Java 8 in test modules, but the main library targets Java 5 bytecode. By dropping support for older versions of Java, Eclipse Collections can benefit from new features and better integrate with the standard libraries.
 
 * Make Eclipse Collections [functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/lang/FunctionalInterface.html) extend [Java 8 functional interfaces](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html)
-* Create our own Streams and override the `stream()` method for better performance
 * Add new API methods that return `Optional`
-* Change our `SortedSet` and `SortedMap` implementations to additionally implement `NavigableSet` and `NavigableMap` respectively
+* Add Java 8 feature compatible APIs such as `reduce`, `reduceInPlace`, `summarize{Int/Float/Long/Double}`
+* Add Collectors2 utility class that contains Collector implementations that work well with Eclipse Collections types and algorithms.
 * Use default methods to reduce lines of code and jar size
 
 **Schedule Plan:**
