@@ -13,7 +13,7 @@ Leverage features of Java 8. Eclipse Collections already uses Java 8 in test mod
 
 **Schedule Plan:**
 * Early July: 8.0 Milestone 1 => [Released](https://github.com/eclipse/eclipse-collections/releases/tag/8.0.0-M1)
-* Late Aug: 8.0 Milestone 2
+* Late Aug: 8.0 Release Candidate
 * Early Sep: 8.0 Release
 
 Eclipse Collections 7.1
