@@ -1,7 +1,11 @@
+Eclipse Collections 9.0
+-----------------------
+TBD
+
 Eclipse Collections 8.0
 -----------------------
 
-**Target: September 2016**
+**Target: September 2016** => [Released](https://github.com/eclipse/eclipse-collections/releases/tag/8.0.0)
 
 Leverage features of Java 8. Eclipse Collections already uses Java 8 in test modules, but the main library targets Java 5 bytecode. By dropping support for older versions of Java, Eclipse Collections can benefit from new features and better integrate with the standard libraries.
 
@@ -13,8 +17,7 @@ Leverage features of Java 8. Eclipse Collections already uses Java 8 in test mod
 
 **Schedule Plan:**
 * Early July: 8.0 Milestone 1 => [Released](https://github.com/eclipse/eclipse-collections/releases/tag/8.0.0-M1)
-* Late Aug: 8.0 Release Candidate
-* Early Sep: 8.0 Release
+* Early Sep: 8.0 Release => [Released](https://github.com/eclipse/eclipse-collections/releases/tag/8.0.0)
 
 Eclipse Collections 7.1
 -----------------------
