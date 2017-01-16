@@ -1,6 +1,7 @@
 Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 
 ### 2016
+* Kristen O'Leary and Josaline Zhong presented at the NY Java SIG (Nov.2016) on [[The Java Eightification of Eclipse Collections](https://www.meetup.com/JavaSIG/events/235200007/)].
 * Alex Iliev presented a session at EclipseCon Europe 2016 titled [[The Java Eightification of Eclipse Collections](https://www.eclipsecon.org/europe2016/session/java-eightification-eclipse-collections)]. [[slides](https://www.eclipsecon.org/europe2016/sites/default/files/slides/eclipsecon-eu-2016-eclipse-collections-java-8.pdf)] 
 * Donald Raab and Maurice Naftalin presented a session at JavaOne 2016 titled "Collectors Fair: Developing and Marketing a New Kind of Component". [[slides](https://static.rainfocus.com/oracle/oow16/sess/1462848741026001JnVD/ppt/CollectorsFair_J1_2016_final.pdf)]
 * Nikhil Nanivadekar and Donald Raab presented a session at JavaOne 2016 titled "Robots for the Kid in All of Us". [[slides](https://static.rainfocus.com/oracle/oow16/sess/1462679698175001cuO0/ppt/Robots%20for%20the%20Kid%20in%20All%20of%20Us.pptx)]
