@@ -1,6 +1,7 @@
 Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 
 ### 2016
+* Donald Raab and Maurice Naftalin presented a session at JavaOne 2016 titled "Collectors Fair: Developing and Marketing a New Kind of Component". [[slides](https://static.rainfocus.com/oracle/oow16/sess/1462848741026001JnVD/ppt/CollectorsFair_J1_2016_final.pdf)
 * Donald Raab and Kristen O'Leary conducted a tutorial at EclipseCon North America 2016 on the Eclipse Collections Kata. [[slides](https://www.eclipsecon.org/na2016/sites/default/files/slides/Eclipse_Collections_Mini_Kata.pdf)] [[kata code](https://github.com/eclipse/eclipse-collections-kata/tree/master/pet-kata)]
 * Nikhil Nanivadekar presented at Utah Java Users Group on _Eclipse Collections - An Inside Look_. [[slides](http://www.goldmansachs.com/gs-collections/documents/UJUG_2016.pptx)]
 
