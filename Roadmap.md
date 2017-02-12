@@ -1,6 +1,29 @@
 Eclipse Collections 9.0
 -----------------------
-TBD
+**Target: September 2017**
+
+Schedule Plan
+
+|Date|Milestone|
+|:---|:------- |
+|May 17th, 2017|9.0-M1|
+|Jul 12th, 2017|9.0-M2|
+|Aug 30th, 2017|9.0-RC (a.k.a feature complete). Release review gets kicked off|
+|Sep 13th, 2017|9.0 release review concludes|
+|Sep 14th, 2017|9.0 release gets uploaded to Maven Central|
+
+Eclipse Collections 8.1
+-----------------------
+
+**Target: March 2017**
+
+Schedule Plan
+
+|Date|Milestone|
+|:---|:------- |
+|Mar 1st, 2017|8.1-RC (a.k.a feature complete). Release review gets kicked off|
+|Mar 15th, 2017|8.1 release review concludes|
+|Mar 16th, 2017| 8.1 release gets uploaded to Maven Central|
 
 Eclipse Collections 8.0
 -----------------------
