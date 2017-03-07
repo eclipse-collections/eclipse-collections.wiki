@@ -7,10 +7,10 @@ Schedule Plan
 |Date|Milestone|
 |:---|:------- |
 |May 17th, 2017|9.0-M1|
-|Jul 12th, 2017|9.0-M2|
-|Aug 30th, 2017|9.0-RC (a.k.a feature complete). Release review gets kicked off|
-|Sep 13th, 2017|9.0 release review concludes|
-|Sep 14th, 2017|9.0 release gets uploaded to Maven Central|
+|Jul 19th, 2017|9.0-M2|
+|Sep 6th, 2017|9.0-RC (a.k.a feature complete). Release review gets kicked off|
+|Sep 20th, 2017|9.0 release review concludes|
+|Sep 21st, 2017|9.0 release gets uploaded to Maven Central|
 
 Eclipse Collections 8.1
 -----------------------
