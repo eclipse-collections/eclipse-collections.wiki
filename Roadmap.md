@@ -6,13 +6,12 @@ Schedule Plan
 
 |Date|Milestone|
 |:---|:------- |
-|Jun 30th, 2017|9.0-M1|
-|Jul 31th, 2017|9.0-M2|
+|Jul 31th, 2017|9.0-M1|
 |Sep 6th, 2017|9.0-RC (a.k.a feature complete). Release review gets kicked off|
 |Sep 20th, 2017|9.0 release review concludes|
 |Sep 21st, 2017|9.0 release gets uploaded to Maven Central|
 
-Eclipse Collections 8.3
+Eclipse Collections 8.2
 -----------------------
 **Target: June 2017**
 
@@ -20,21 +19,9 @@ Schedule Plan
 
 |Date|Milestone|
 |:---|:------- |
-|May 17th, 2017|8.3-RC (a.k.a feature complete). Release review gets kicked off|
-|Jun 7th, 2017|8.3 release review concludes|
-|Jun 8th, 2017|8.3 release gets uploaded to Maven Central|
-
-Eclipse Collections 8.2
------------------------
-**Target: April 2017**
-
-Schedule Plan
-
-|Date|Milestone|
-|:---|:------- |
-|Apr 02th, 2017|8.2-RC (a.k.a feature complete). Release review gets kicked off|
-|Apr 19th, 2017|8.2 release review concludes|
-|Apr 20th, 2017|8.2 release gets uploaded to Maven Central|
+|Jun 01th, 2017|8.2-RC (a.k.a feature complete). Release review gets kicked off|
+|Jun 21st, 2017|8.2 release review concludes|
+|Jun 28th, 2017|8.2 release gets uploaded to Maven Central|
 
 Eclipse Collections 8.1
 -----------------------
