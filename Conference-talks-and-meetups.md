@@ -1,4 +1,8 @@
-Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
+Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse 
+Collections.
+
+### 2017
+* Donald Raab, Leo Lima and Nikhil Nanivadekar presented [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.slideshare.net/NikhilNanivadekar/collectionscomparejdk-eclipse-guava-apache-devoxxus-2017)] at Devoxx US 2017. [[Source Code](https://github.com/nikhilnanivadekar/CollectionsCompare)], [[video](https://www.youtube.com/watch?v=hWwbPguayNA)]  
 
 ### 2016
 * Kristen O'Leary and Josaline Zhong presented at the NY Java SIG (Nov.2016) on [[The Java Eightification of Eclipse Collections](https://www.meetup.com/JavaSIG/events/235200007/)].
