@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Conference talks and meetups]]
 - [[Articles]]
+- [[Blogs]]
 - [[Roadmap]]
 - [[Release instructions (for committers)]]
