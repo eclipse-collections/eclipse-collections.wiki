@@ -1,5 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 
+* Introduction to Eclipse Collections from Baeldung [[Article](http://www.baeldung.com/eclipse-collections)]
 * Donald Raab was interviewed by InfoQ on the move of GS Collections to the Eclipse Foundation as Eclipse Collections [[Article - English](https://www.infoq.com/news/2016/01/GS-Collections-Eclipse-Foundn)] [[Article - Chinese](http://www.infoq.com/cn/news/2016/01/GS-Collections-Eclipse-Foundn)]
 * Donald Raab wrote a two-part article on GS Collections by Example. 
 * - [[Part 1 - English](http://www.infoq.com/articles/GS-Collections-by-Example-1)] [[Part 2 - English](http://www.infoq.com/articles/GS-Collections-by-Example-2)] 
