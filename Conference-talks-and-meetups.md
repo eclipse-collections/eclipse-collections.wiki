@@ -2,6 +2,7 @@ Before 2016, all talks covered GS Collections rather than Eclipse Collections. T
 Collections.
 
 ### 2017
+* Leonardo Lima, Nikhil Nanivadekar and Donald Raab presented [[Video: Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.youtube.com/watch?v=QwZF8xQHlxE&list=PLX8CzqL3ArzXH0UdTJRar5n7bnJv7hWDc&index=40)] at JavaOne 2017 in San Francisco (October 2017)
 * Nikhil Nanivadekar presented [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.slideshare.net/NikhilNanivadekar/collectionscomparejdk-eclipse-guava-apache-gids-2017)] at GIDS 2017 in Bangalore (April 2017)
 * Donald Raab, Leo Lima and Nikhil Nanivadekar presented [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.slideshare.net/NikhilNanivadekar/collectionscomparejdk-eclipse-guava-apache-devoxxus-2017)] at Devoxx US 2017 (March 2017). [[source Code](https://github.com/nikhilnanivadekar/CollectionsCompare)], [[video](https://www.youtube.com/watch?v=hWwbPguayNA)]  
 
