@@ -18,7 +18,7 @@ Collections.
 * Java Day Tokyo 2015 [[video (in Japanese)](https://youtu.be/e8FSqJv1htU)]
 * Scala Days San Francisco 2015 - Scala Collections Performance. [[video](https://www.parleys.com/tutorial/scala-collections-performance)]
 * QCon New York 2015 - Hash Spreads and Probe Functions. [[video](https://www.infoq.com/presentations/minitalk-testing-config-spreads)]
-* Java One 2015 - Eclipse Collections By Example. [[slides](https://published-rs.lanyonevents.com/published/oracleus2015/sessionsFiles/1528/CON10915_Raab-2015-10-28%20JavaOne%20-%20EclipseCollectionsByExample_20151023.pptx)]
+* Java One 2015 - Eclipse Collections By Example
 
 ### 2014
 * QCon New York 2014 - Performance of the parallel-lazy APIs in Java 8, Scala, and GS Collections. [[video and slides](http://www.infoq.com/presentations/java-streams-scala-parallel-collections)]
