@@ -1,2 +1,1 @@
-* https://medium.com/@donraab
-* https://medium.com/@nikhilnanivadekar
+* https://medium.com/search?q=Eclipse%20Collections
