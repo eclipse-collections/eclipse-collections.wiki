@@ -25,5 +25,5 @@ Collections.
 * InfoQ Interview about the Origins and Benefits of GS Collections. [[video](http://www.infoq.com/interviews/motlin-GS-collections)]
 
 ### 2012
-* QCon New York 2012 - Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] [[speaker info](https://qconnewyork.com/ny2015/ny2015/speakers/mohammad-rezaei.html)]
+* QCon New York 2012 - Fine Grained Coordinated Parallelism in a Real World Application [[video](http://www.infoq.com/presentations/Fine-Grained-Parallelism)] 
 * JVM Language Summit 2012 - Java Collections Framework design. [[slides](http://wiki.jvmlangsummit.com/images/c/c2/Raab_Collections_Design.pdf)]
