@@ -8,5 +8,4 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * - [[Part 1 - Chinese](http://www.infoq.com/cn/articles/gs-collections-examples-tutorial-part1)] [[Part 2 - Chinese](http://www.infoq.com/cn/articles/gs-collections-examples-tutorial-part2)] 
 * - [[Part 1 - Brazilian Portuguese](https://www.infoq.com/br/articles/GS-Collections-by-Example-1)] [[Part 2 - Brazilian Portuguese](https://www.infoq.com/br/articles/GS-Collections-by-Example-2)] 
 * - [[Part 1 - French](https://www.infoq.com/fr/articles/GS-Collections-by-Example-1)] [[Part 2 - French](https://www.infoq.com/fr/articles/GS-Collections-by-Example-2)]
-* Java Magazine Interview about Java 8 and JCP work. [[article](http://www.oraclejavamagazine-digital.com/javamagazine/march_april_2014?sub_id=D6nCjwsqA1CBL#pg24)]
 * jClarity Interiew - Stalwarts in Tech series. [[interview](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
