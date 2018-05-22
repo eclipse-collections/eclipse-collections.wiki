@@ -1,3 +1,13 @@
+Eclipse Collections 10.0
+-----------------------
+**Target: October 2018**
+
+Schedule Plan
+
+|Date|Milestone|
+|:---|:------- |
+|August 15th, 2018|10.0.0.M1|
+
 Eclipse Collections 9.2
 -----------------------
 **Target: May 2018**
