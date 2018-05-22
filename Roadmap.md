@@ -1,3 +1,28 @@
+Eclipse Collections 9.2
+-----------------------
+**Target: May 2018**
+
+Schedule Plan
+
+|Date|Milestone|
+|:---|:------- |
+|Feb 10th, 2018|9.2.0.M1|
+|May 16th, 2018|9.2 release review concludes|
+|May 20th, 2018|9.2 release gets uploaded to Maven Central|
+
+Eclipse Collections 9.1
+-----------------------
+**Target: January 2018**
+
+Schedule Plan
+
+|Date|Milestone|
+|:---|:------- |
+|Dec 6th, 2017|9.1.0.M1 (feature complete). Release review gets kicked off|
+|Dec 11th, 2017|9.1.0.M2|
+|Dec 20th, 2017|9.1 release review concludes|
+|Jan 2nd, 2018|9.1 release gets uploaded to Maven Central|
+
 Eclipse Collections 9.0
 -----------------------
 **Target: September 2017**
