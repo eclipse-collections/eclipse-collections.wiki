@@ -18,7 +18,7 @@ Schedule Plan
 
 |Date|Milestone|
 |:---|:------- |
-|Dec 6th, 2017|9.1.0.M1 (feature complete). Release review gets kicked off|
+|Dec 6th, 2017|9.1.0.M1|
 |Dec 11th, 2017|9.1.0.M2|
 |Dec 20th, 2017|9.1 release review concludes|
 |Jan 2nd, 2018|9.1 release gets uploaded to Maven Central|
