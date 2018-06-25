@@ -2,3 +2,7 @@ Eclipse Collections is a collections framework for Java. It has JDK-compatible L
 
 * [[Reference Guide](https://github.com/eclipse/eclipse-collections/blob/master/docs/guide.md)]
 * [[Eclipse Collections Kata](https://github.com/eclipse/eclipse-collections-kata)]
+* [[Conference talks and meetups](https://github.com/eclipse/eclipse-collections/wiki/Conference-talks-and-meetups)]
+* [[Articles](https://github.com/eclipse/eclipse-collections/wiki/Articles)]
+* [[Blogs](https://github.com/eclipse/eclipse-collections/wiki/Blogs)]
+* [[Roadmap](https://github.com/eclipse/eclipse-collections/wiki/Roadmap)]
