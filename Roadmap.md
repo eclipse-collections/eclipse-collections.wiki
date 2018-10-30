@@ -1,6 +1,6 @@
 Eclipse Collections 10.0
 -----------------------
-**Target: October 2018**
+**Target: December 2018**
 
 Schedule Plan
 
