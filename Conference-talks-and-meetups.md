@@ -2,6 +2,8 @@ Before 2016, all talks covered GS Collections rather than Eclipse Collections. T
 Collections.
 
 ### 2018
+* CodeOne 2018 in San Francisco (October 2018) [JVM.Languages.Compare(Java, Kotlin, Groovy, Scala)]
+* QCon New York 2018 (June 2018) [[Invest in Your Java Katalogue](https://www.infoq.com/presentations/java-katas)] 
 * Devnexus 2018 in Atlanta (February 2018) [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://devnexus.com/archive/devnexus2018/presentations/1629/)]
 * Virtual Eclipse Community MeetUp (February 2018) [[API Deep Dive- Designing Eclipse Collections](https://www.meetup.com/Virtual-Eclipse-Community-MeetUp/events/246678735/)]
 
