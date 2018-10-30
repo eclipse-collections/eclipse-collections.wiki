@@ -3,6 +3,7 @@ Collections.
 
 ### 2018
 * Devnexus 2018 in Atlanta (February 2018) [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://devnexus.com/archive/devnexus2018/presentations/1629/)]
+* Virtual Eclipse Community MeetUp (February 2018) [[API Deep Dive- Designing Eclipse Collections](https://www.meetup.com/Virtual-Eclipse-Community-MeetUp/events/246678735/)]
 
 ### 2017
 *  JavaOne 2017 in San Francisco (October 2017) [[Video: Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.youtube.com/watch?v=QwZF8xQHlxE&list=PLX8CzqL3ArzXH0UdTJRar5n7bnJv7hWDc&index=40)] 
