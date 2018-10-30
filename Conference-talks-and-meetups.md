@@ -9,6 +9,7 @@ Collections.
 
 ### 2017
 *  JavaOne 2017 in San Francisco (October 2017) [[Video: Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.youtube.com/watch?v=QwZF8xQHlxE&list=PLX8CzqL3ArzXH0UdTJRar5n7bnJv7hWDc&index=40)] 
+* QCon New York 2017 (June 2017) [[The Java Evolution of Eclipse Collections](https://www.infoq.com/presentations/java-eclipse-collections)]
 * GIDS 2017 in Bangalore (April 2017) [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.slideshare.net/NikhilNanivadekar/collectionscomparejdk-eclipse-guava-apache-gids-2017)] 
 * Devoxx US 2017 (March 2017) [[Collections.compare(JDK, Eclipse, Guava, Apache...);](https://www.slideshare.net/NikhilNanivadekar/collectionscomparejdk-eclipse-guava-apache-devoxxus-2017)] [[source Code](https://github.com/nikhilnanivadekar/CollectionsCompare)], [[video](https://www.youtube.com/watch?v=hWwbPguayNA)]  
 
