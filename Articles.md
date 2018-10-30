@@ -1,7 +1,7 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 
 * Refactoring to Eclipse Collections: Making Your Java Streams Leaner, Meaner, and Cleaner [[InfoQ Article](https://www.infoq.com/articles/Refactoring-to-Eclipse-Collections)]
-* Introduction to Eclipse Collections [[Article](http://www.baeldung.com/eclipse-collections)]
+* Introduction to Eclipse Collections [[Baeldung Article](http://www.baeldung.com/eclipse-collections)]
 * The Java Evolution of Eclipse Collections [[InfoQ Article](https://www.infoq.com/articles/eclipse-collections)]
 * InfoQ Interview on the move of GS Collections to the Eclipse Foundation as Eclipse Collections [[Article - English](https://www.infoq.com/news/2016/01/GS-Collections-Eclipse-Foundn)] [[Article - Chinese](http://www.infoq.com/cn/news/2016/01/GS-Collections-Eclipse-Foundn)]
 * GS Collections by Example Articles on InfoQ. 
