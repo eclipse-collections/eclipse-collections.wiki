@@ -4,6 +4,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * Baeldung: Introduction to Eclipse Collections [[Article](http://www.baeldung.com/eclipse-collections)]
 ## 2017
 * InfoQ: The Java Evolution of Eclipse Collections [[English](https://www.infoq.com/articles/eclipse-collections)] [[Chinese](http://www.infoq.com/cn/articles/eclipse-collections)] [[Brazilian Portuguese](https://www.infoq.com/br/articles/eclipse-collections)]
+## 2016
 * InfoQ: Interview on the move of GS Collections to the Eclipse Foundation as Eclipse Collections [[English](https://www.infoq.com/news/2016/01/GS-Collections-Eclipse-Foundn)] [[Chinese](http://www.infoq.com/cn/news/2016/01/GS-Collections-Eclipse-Foundn)]
 * InfoQ: GS Collections by Example Articles 
 * - English [[Part 1](http://www.infoq.com/articles/GS-Collections-by-Example-1)] [[Part 2](http://www.infoq.com/articles/GS-Collections-by-Example-2)] 
