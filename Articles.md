@@ -1,6 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2018
-*DZone: [API Design of Eclipse Collections](https://dzone.com/articles/jvm-advent-calendar-api-design-of-eclipse-collecti) 
+* DZone (Java): [API Design of Eclipse Collections](https://dzone.com/articles/jvm-advent-calendar-api-design-of-eclipse-collecti) 
 * Eclipse Foundation: [Optimization Strategies with Eclipse Collections](https://www.eclipse.org/community/eclipse_newsletter/2018/april/collections.php)
 * InfoQ: Refactoring to Eclipse Collections: Making Your Java Streams Leaner, Meaner, and Cleaner [[English](https://www.infoq.com/articles/Refactoring-to-Eclipse-Collections)] [[Chinese](http://www.infoq.com/cn/articles/Refactoring-to-Eclipse-Collections)] [[Brazilian Portuguese](https://www.infoq.com/br/articles/Refactoring-to-Eclipse-Collections)]
 * Baeldung: [Introduction to Eclipse Collections](http://www.baeldung.com/eclipse-collections) 
