@@ -1,6 +1,18 @@
 Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Hudson release build.
 
-The release workflow involves running 3 Hudson builds.
+The release workflow involves the below steps:
+1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
+2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a bugzilla. [Example](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548717)
+3. Initiate PMC review by sending an email to PMC. [Example](https://www.eclipse.org/lists/technology-pmc/msg11143.html)
+4. Initiate IP review from the project page. It will create an IPZilla. [Example](https://dev.eclipse.org/ipzilla/show_bug.cgi)
+Once steps from 1 through 4 are done and complete then follow the below steps:
+
+5. Trigger Hudson Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch).
+6. Trigger Hudson Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
+7. Trigger Hudson Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
+8. Trigger Hudson Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
+ 
+11. Trigger Hudson build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version).
 
 ### Regular release from master
 
@@ -16,7 +28,6 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.
 2. Update version number in the pom files, e.g. from `7.1.0-SNAPSHOT` to `7.1.0`.
 3. Commit and push the version number changes to `master`.
 4. Tag the previous commit, e.g. annotated tag `7.1.0`.
-5. Invoke [deploy](https://hudson.eclipse.org/collections/job/deploy/) build for the new tag.
 
 ### Service (patch) release from branch
 
@@ -34,7 +45,34 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.
 2. Update version number in the pom files, e.g. from `7.0.1-SNAPSHOT` to `7.0.1`.
 3. Commit and push the version number changes to branch, e.g. `7.0.x`.
 4. Tag the previous commit, e.g. annotated tag `7.0.1`.
-5. Invoke [deploy](https://hudson.eclipse.org/collections/job/deploy/) build for the new tag.
+
+### Deploy artifacts to Sonatype for Maven Central
+#### Hudson Build: [deploy](https://hudson.eclipse.org/collections/job/deploy/) build for the new tag.
+
+This build will invoke the steps below internally.
+1. Clone the annotated tag.
+2. Run the build (clean, install)
+3. Sign the jar
+4. Deploy to [Sonatype](https://oss.sonatype.org/#welcome)
+
+### Publish artifacts to p2 Repo
+#### Hudson Build: [publish-p2-repo](https://hudson.eclipse.org/collections/job/publish-p2-repo/) build for the new tag.
+
+This build will invoke the steps below internally.
+1. Clone the annotated tag.
+2. Run the build (clean, install)
+3. Create a zip artifact
+4. Create a folder with the release tag in `/home/data/httpd/download.eclipse.org/collections`
+5. Move the zip artifact to the folder
+
+### Create Javadoc
+#### Hudson Build: [Javadoc](https://hudson.eclipse.org/collections/job/javadoc/) build for the new tag.
+
+This build will invoke the steps below internally.
+1. Clone the annotated tag.
+2. Run the build (clean, install, javadoc)
+3. javadocs will be available in workspace
+
 
 ### Start a new release version development (a.k.a. SNAPSHOT version)
 
