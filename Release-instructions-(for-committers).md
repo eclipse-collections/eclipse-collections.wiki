@@ -81,9 +81,10 @@ This build will invoke the steps below internally.
 
 _You need permissions to perform this step. Refer to [How to get Sonatype Permissions](#how-to-get-sonatype-permissions)_
 1. Once deploy to Sonatype finishes, go to Sonatype Repo and search for eclipse-collections. Sometimes it can take a while for the artifacts to be available on Sonatype.
-2. Close the artifact
-3. Release and drop the Repo
-4. Sonatype will push the artifacts to Maven Central. It takes up to 6 hours for the artifacts to be available
+2. Verify the artifacts and the contents. Generally check the version numbers, if jars, javadoc, etc are present. Maven Central is immutable so be careful.
+3. Close the artifact
+4. Release and drop the Repo
+5. Sonatype will push the artifacts to Maven Central. It takes up to 6 hours for the artifacts to be available
 
 ### Publish Javadoc
 
