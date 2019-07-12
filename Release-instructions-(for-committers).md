@@ -89,7 +89,7 @@ _You need permissions to perform this step. Refer to [How to get Sonatype Permis
 ### Publish Javadoc
 
 1. Once the Javadoc build finishes download the Javadoc artifacts from the [workspace](https://hudson.eclipse.org/collections/job/javadoc/ws/target/).
-2. Add it to the Eclipse Collections Website repo. It is hosted at the Eclipse Foundation. Repo Link:[To be updated](#)
+2. Add it to the Eclipse Collections Website repo. It is hosted at the Eclipse Foundation. Repo Link:`[ssh://<EclipseId>@git.eclipse.org:29418/www.eclipse.org/collections]`
 3. Update all the index.html using the site folder in the Eclipse Collections GitHub Repo as reference.
 4. Commit and push
 5. Changes should reflect within a few minutes. Do a hard refresh of the website on your browser to verify.
