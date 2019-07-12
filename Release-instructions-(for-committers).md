@@ -5,12 +5,15 @@ The release workflow involves the below steps:
 2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a bugzilla. [Example](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548717)
 3. Initiate PMC review by sending an email to PMC. [Example](https://www.eclipse.org/lists/technology-pmc/msg11143.html)
 4. Initiate IP review from the project page. It will create an IPZilla. [Example](https://dev.eclipse.org/ipzilla/show_bug.cgi)
+
 Once steps from 1 through 4 are done and complete then follow the below steps:
 
 5. Trigger Hudson Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch).
 6. Trigger Hudson Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
 7. Trigger Hudson Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
 8. Trigger Hudson Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
+9. [Publish to Maven Central](#publish-to-maven-central)
+10. [Publish Javadoc](#publish-javadoc)
  
 11. Trigger Hudson build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version).
 
@@ -73,6 +76,22 @@ This build will invoke the steps below internally.
 2. Run the build (clean, install, javadoc)
 3. javadocs will be available in workspace
 
+### Publish to Maven Central
+#### Sonatype Repo: [Sonatype Repo](https://oss.sonatype.org/#stagingRepositories) search for eclipse-collections.
+
+_You need permissions to perform this step. Refer to [How to get Sonatype Permissions](#how-to-get-sonatype-permissions)_
+1. Once deploy to Sonatype finishes, go to Sonatype Repo and search for eclipse-collections. Sometimes it can take a while for the artifacts to be available on Sonatype.
+2. Close the artifact
+3. Release and drop the Repo
+4. Sonatype will push the artifacts to Maven Central. It takes up to 6 hours for the artifacts to be available
+
+### Publish Javadoc
+
+1. Once the Javadoc build finishes download the Javadoc artifacts from the [workspace](https://hudson.eclipse.org/collections/job/javadoc/ws/target/).
+2. Add it to the Eclipse Collections Website repo. It is hosted at the Eclipse Foundation. Repo Link:[To be updated](#)
+3. Update all the index.html using the site folder in the Eclipse Collections GitHub Repo as reference.
+4. Commit and push
+5. Changes should reflect within a few minutes. Do a hard refresh of the website on your browser to verify.
 
 ### Start a new release version development (a.k.a. SNAPSHOT version)
 
@@ -89,3 +108,9 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `8.
 1. Clone `master` from GitHub.
 2. Update version number in the pom files, e.g. from `7.1.0` to `8.0.0-SNAPSHOT`.
 3. Commit and push the version number changes to `master`.
+
+## How to get Sonatype Permissions
+
+1. Create an id in Sonatype by visiting the [Jira](#https://issues.sonatype.org/secure/Dashboard.jspa). Click on Sign up for Account.
+2. After you have created the id, ask another committer to raise a Jira to get permission. [Example](https://issues.sonatype.org/browse/OSSRH-28882)
+3. Once permissions are created you are set for [OSS Sonatype](https://oss.sonatype.org/#welcome)
