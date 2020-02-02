@@ -1,9 +1,10 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2019
-* DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections](https://dzone.com/articles/jvm-calendar-hidden-treasures-of-eclipse-collectio)
+* DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections](https://dzone.com/articles/jvm-advent-calendar-hidden-treasures-of-eclipse-co)
 * Baeldung: [Benchmark JDK Collections vs Eclipse Collections](https://www.baeldung.com/jdk-collections-vs-eclipse-collections)
 * Baeldung: [Primitive Collections in Eclipse Collections](https://www.baeldung.com/java-eclipse-primitive-collections)
 ## 2018
+* DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections](https://dzone.com/articles/jvm-calendar-hidden-treasures-of-eclipse-collectio)
 * DZone: [API Design of Eclipse Collections](https://dzone.com/articles/jvm-advent-calendar-api-design-of-eclipse-collecti)
 * Java Code Geeks: [API Design of Eclipse Collections](https://www.javacodegeeks.com/2018/12/api-design-eclipse-collections.html) 
 * Eclipse Foundation: [Optimization Strategies with Eclipse Collections](https://www.eclipse.org/community/eclipse_newsletter/2018/april/collections.php)
