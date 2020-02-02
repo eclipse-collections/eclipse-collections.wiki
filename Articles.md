@@ -1,4 +1,7 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
+## 2019
+* Baeldung: [Benchmark JDK Collections vs Eclipse Collections](https://www.baeldung.com/jdk-collections-vs-eclipse-collections)
+* Baeldung: [Primitive Collections in Eclipse Collections](https://www.baeldung.com/java-eclipse-primitive-collections)
 ## 2018
 * DZone: [API Design of Eclipse Collections](https://dzone.com/articles/jvm-advent-calendar-api-design-of-eclipse-collecti)
 * Java Code Geeks: [API Design of Eclipse Collections](https://www.javacodegeeks.com/2018/12/api-design-eclipse-collections.html) 
