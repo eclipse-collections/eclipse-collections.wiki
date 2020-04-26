@@ -13,6 +13,9 @@ image::https://github.com/eclipse/eclipse-collections/blob/master/artwork/eclips
 `*Closes #<issue-number>*` +
 Proper commit messaging instructions are at: https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages
 
+. Add (or remove) the changes to git (see git add or git rm help online) +
+`*git add *` 
+
 . Commit and push changes to fork (-s is for signoff) +
 `*git commit -m "message" -s*`
 
