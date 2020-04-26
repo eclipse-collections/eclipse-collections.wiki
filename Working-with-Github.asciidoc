@@ -23,7 +23,7 @@ Proper commit messaging instructions are at: https://github.com/eclipse/eclipse-
 `*git rebase -i upstream/master*`
 
 . The interactive rebase is a mechanism to squash all individual commits of the fork to one single commit.
-. . You should see a list of commits, each commit starting with the word "pick".
+.. You should see a list of commits, each commit starting with the word "pick".
   . Ensure the first commit says "pick" and change the rest from "pick" to "squash". -- This will squash each commit into the previous commit, which will continue until every commit is squashed into the first commit.
   . Save and close the editor.
   . You will get an opportunity to change the commit message.
