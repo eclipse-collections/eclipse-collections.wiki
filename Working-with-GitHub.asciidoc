@@ -1,25 +1,44 @@
 image::https://github.com/eclipse/eclipse-collections/blob/master/artwork/eclipse-collections-logo.png[Eclipse COllections Logo, 300,align="center"] 
 
-
 . Fork from the main project. We use the master branch in this example. +
 **Link**: https://github.com/eclipse/eclipse-collections
 
-. Define *upstream* git remote +
+. Copy this forked repository's link. Usually, this contains your account name. +
+Example: https://github.com/<username>/eclipse-collections.git
+
+. Create a local clone of this fork. +
+`*cd <working directory>*` +
+`*git clone <link from step 2>*` +
+
+. Configure *upstream* remote +
 `*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
 
-. Check out your fork and make the changes
-
-. Create a proper commit message that starts with the text: +
-`*Closes #<issue-number>*` +
-Proper commit messaging instructions are at: https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages
+. Syncing fork +
+`*git fetch --all*` +
+`*git rebase upstream/master*`
 
 . Add (or remove) the changes to git (see git add or git rm help online) +
 `*git add * *` 
 
-. Commit and push changes to fork (-s is for signoff) +
-`*git commit -m "message" -s*`
+. Commit and push changes to fork +
+`*git commit --message "Closes #<issue-number>. My commit message as per guidelines above" --signoff*` +
+`*git push*` 
+ .. https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
+ .. Commit message must begin with `Closes #<issue-number>` +
 
-. When you're ready for the pull request, rebase +
+. When you're ready for the pull request, 
+.. Sync your fork (See step 5) 
+.. `*git push*` +
+
+. Create a Pull request via the Github UI.
+
+. Pull requests may result in review comments or build failures.
+
+. Make necessary code changes to address the review feedback.
+
+. Repeat steps 6 and 7 to add, commit and push changes. + 
+
+. If you have more than one commit, squash multiple commits into one and then push them using interactive rebase +
 `*git rebase -i upstream/master*`
 
 . The interactive rebase is a mechanism to squash all individual commits of the fork to one single commit.
@@ -27,28 +46,10 @@ Proper commit messaging instructions are at: https://github.com/eclipse/eclipse-
 .. Ensure the first commit says "pick" and change the rest from "pick" to "squash". -- This will squash each commit into the previous commit, which will continue until every commit is squashed into the first commit.
 .. Save and close the editor.
 .. You will get an opportunity to change the commit message +
-`*git commit --amend --signoff*`
 .. Save and close the editor again.
 .. Force push the final, squashed commit +
-`*git push -f origin master*`
+`*git push -f*`
 
-. Issue a Pull request via the Github UI
+. Pull request is automatically updated with the recent changes.
 
-. Pull requests may result in review comments or build failures.
-
-. Make necessary changes to the code.
-
-. Commit changes. +
-`*git commit -m "message" -s*`
-
-. Rerun a rebase. +
-`*git rebase -i upstream/master*`
-
-. Compact the commits into one commit.
-
-. Push changes back to the fork. +
-`*git push -f origin master*`
-
-. Pull request is automatically updated with the the recent changes.
-
-. Rinse an repeat until review is signed off.
+. Rinse and repeat until the Pull request is approved and merged. 
