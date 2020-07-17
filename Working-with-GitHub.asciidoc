@@ -52,4 +52,4 @@ Example: https://github.com/<username>/eclipse-collections.git
 
 . Pull request is automatically updated with the recent changes.
 
-. Rinse and repeat until the Pull request is approved and merged. 
+. Rinse and repeat until pull request is approved and merged. 
