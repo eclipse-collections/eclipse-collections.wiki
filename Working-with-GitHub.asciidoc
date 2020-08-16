@@ -10,6 +10,7 @@ Example: https://github.com/<username>/eclipse-collections.git
 . Create a local clone of this fork. +
 `*cd <working directory>*` +
 `*git clone <link from step 2>*` +
+`*cd eclipse-collections*` +
 
 . Configure *upstream* remote +
 `*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
