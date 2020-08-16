@@ -1,4 +1,5 @@
 image::https://github.com/eclipse/eclipse-collections/blob/master/artwork/eclipse-collections-logo.png[Eclipse COllections Logo, 300,align="center"] 
+== First time setup
 
 . Fork from the main project. We use the master branch in this example. +
 **Link**: https://github.com/eclipse/eclipse-collections
@@ -13,6 +14,8 @@ Example: https://github.com/<username>/eclipse-collections.git
 . Configure *upstream* remote +
 `*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
 
+== Working on a pull request
+
 . Syncing fork +
 `*git fetch --all*` +
 `*git rebase upstream/master*`
@@ -21,10 +24,10 @@ Example: https://github.com/<username>/eclipse-collections.git
 `*git add * *` 
 
 . Commit and push changes to fork +
-`*git commit --message "Closes #<issue-number>. My commit message as per guidelines above" --signoff*` +
+`*git commit --message "My commit message as per guidelines above" --signoff*` +
 `*git push*` 
  .. https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
- .. Commit message must begin with `Closes #<issue-number>` +
+ .. If a Github issue exists that this PR is fixing, add "Fixes #<issue>" or "Resolves #<issue>" at the end of the commit message, or on a new line. You don't have to create a new issue just to close it with a PR. A PR is an issue (they share a namespace / sequence number).
 
 . When you're ready for the pull request, 
 .. Sync your fork (See step 5) 
