@@ -7,13 +7,16 @@ image::https://github.com/eclipse/eclipse-collections/blob/master/artwork/eclips
 . Copy this forked repository's link. Usually, this contains your account name. +
 Example: https://github.com/<username>/eclipse-collections.git
 
-. Create a local clone of this fork. +
+. Create a local clone of this fork. By default git will create a remote named `origin`+
 `*cd <working directory>*` +
 `*git clone <link from step 2>*` +
 `*cd eclipse-collections*` +
 
 . Configure *upstream* remote +
 `*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
+
+. Fetch contents from remote +
+`*git fetch --all*`
 
 == Working on a pull request
 Note: git is quite flexible and there are many ways to do this work. The following is a very condensed, 
@@ -22,13 +25,12 @@ is not discussed below.
 
 . Syncing fork +
 `*git fetch --all*` +
-`*git rebase upstream/master*`
+`*git pull upstream master --rebase*`
 
 . Add (or remove) the changes to git (see git add or git rm help online) +
-`*git add * *` 
 
 . Commit and push changes to fork +
-`*git commit --message "My commit message as per guidelines above" --signoff*` +
+`*git commit --message "My commit message as per guidelines" --signoff*` +
 `*git push*` 
  .. https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
  .. If a Github issue exists that this PR is fixing, add "Fixes #<issue>" or "Resolves #<issue>" at the end of the commit message, or on a new line. You don't have to create a new issue just to close it with a PR. A PR is an issue (they share a namespace / sequence number).
