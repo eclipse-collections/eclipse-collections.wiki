@@ -16,6 +16,9 @@ Example: https://github.com/<username>/eclipse-collections.git
 `*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
 
 == Working on a pull request
+Note: git is quite flexible and there are many ways to do this work. The following is a very condensed, 
+simplified outline. For example, it's prudent to use a branch for working on a sizable code change, which
+is not discussed below.
 
 . Syncing fork +
 `*git fetch --all*` +
