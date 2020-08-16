@@ -4,4 +4,4 @@
 - [[Blogs]]
 - [[Roadmap]]
 - [[Release instructions (for committers)]]
--[[Working with GitHub]]
+- [[Working with GitHub]]
