@@ -34,7 +34,7 @@ is not discussed below.
  .. If a Github issue exists that this PR is fixing, add "Fixes #<issue>" or "Resolves #<issue>" at the end of the commit message, or on a new line. You don't have to create a new issue just to close it with a PR. A PR is an issue (they share a namespace / sequence number).
 
 . When you're ready for the pull request, 
-.. Sync your fork (See step 5) 
+.. Sync your fork (See step 1) 
 .. `*git push*` +
 
 . Create a Pull request via the Github UI.
