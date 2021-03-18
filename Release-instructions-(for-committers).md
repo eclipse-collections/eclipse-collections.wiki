@@ -50,7 +50,7 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.
 4. Tag the previous commit, e.g. annotated tag `7.0.1`.
 
 ### Deploy artifacts to Sonatype for Maven Central
-#### Hudson Build: [deploy](https://hudson.eclipse.org/collections/job/deploy/) build for the new tag.
+#### Hudson Build: [deploy](https://ci.eclipse.org/collections/view/all/job/deploy/) build for the new tag.
 
 This build will invoke the steps below internally.
 1. Clone the annotated tag.
@@ -59,7 +59,7 @@ This build will invoke the steps below internally.
 4. Deploy to [Sonatype](https://oss.sonatype.org/#welcome)
 
 ### Publish artifacts to p2 Repo
-#### Hudson Build: [publish-p2-repo](https://hudson.eclipse.org/collections/job/publish-p2-repo/) build for the new tag.
+#### Hudson Build: [publish-p2-repo](https://ci.eclipse.org/collections/view/all/job/publish-p2-repo/) build for the new tag.
 
 This build will invoke the steps below internally.
 1. Clone the annotated tag.
