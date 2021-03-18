@@ -19,7 +19,7 @@ Once steps from 1 through 4 are done and complete then follow the below steps:
 
 ### Regular release from master
 
-##### Hudson Build: [release](https://hudson.eclipse.org/collections/job/release/)
+##### Hudson Build: [release](https://ci.eclipse.org/collections/job/release/)
 
 ###### Parameters 
 
