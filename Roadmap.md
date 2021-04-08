@@ -8,6 +8,7 @@ Schedule Plan
 |:---|:------- |
 |Nov 2nd, 2020|11.0.0.M1|
 |Mar 18th, 2021|11.0.0.M2|
+|Jul 1st, 2021|11.0.0.M3|
 
 Eclipse Collections 10.4
 -----------------------
