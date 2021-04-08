@@ -3,6 +3,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * Medium [My 25 favorite methods from the Eclipse Collections API](https://medium.com/javarevisited/my-25-favorite-eclipse-collections-apis-a51589ee5c4a?source=friends_link&sk=4376b5fd10ccefe47c4f56905cc89846)
 * Java Magazine [Java still rocks the finance industry](https://blogs.oracle.com/javamagazine/finance-quant-forex-java16)
 * Medium [Primitive Set Operations in Eclipse Collections — Part 2](https://pratha-sirisha.medium.com/primitive-set-operations-in-eclipse-collections-part-2-97cb8e8e5fc7)
+* Medium [Improving the symmetry of converter methods in Eclipse Collections](https://medium.com/javarevisited/improving-the-symmetry-of-converter-methods-in-eclipse-collections-922d74a3f065?source=friends_link&sk=dd79f1892e9ab21f0527c07e26631c6b)
 * My Developer Planet [How to Start Contributing to Open Source](https://mydeveloperplanet.com/2021/01/20/how-to-start-contributing-to-open-source/)
 ## 2020
 * Medium [The next 5 years for Eclipse Collections](https://donraab.medium.com/the-next-5-years-for-eclipse-collections-a1f3ce896c2c?source=friends_link&sk=9c250b7bcfc76635e2fe4bc568342d4f)
