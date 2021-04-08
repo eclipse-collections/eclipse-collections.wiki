@@ -2,6 +2,10 @@ Eclipse Collections 11.0
 -----------------------
 **Target: October 2021**
 
+|Date|Milestone|
+|:---|:------- |
+|November 2nd, 2020|11.0.0.M1|
+|March 18th, 2021|11.0.0.M2|
 
 Eclipse Collections 10.0
 -----------------------
