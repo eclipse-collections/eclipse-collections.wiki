@@ -1,7 +1,9 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2021
+* Java Magazine [Java still rocks the finance industry](https://blogs.oracle.com/javamagazine/finance-quant-forex-java16)
 * My Developer Planet [How to Start Contributing to Open Source]()
 ## 2020
+* Java Magazine [The 25 greatest Java apps ever written](https://blogs.oracle.com/javamagazine/the-top-25-greatest-java-apps-ever-written)
 * DEV.TO [Eclipse Collections now supports Triples](https://dev.to/brianverm/eclipse-collections-now-supports-triples-dkl)
 ## 2019
 * DEV.TO [Eclipse Collections - the features your collections need](https://dev.to/sendilkumarn/eclipse-collections-the-features-your-collections-need-400b)
