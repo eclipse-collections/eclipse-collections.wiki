@@ -9,6 +9,22 @@ Schedule Plan
 |Nov 2nd, 2020|11.0.0.M1|
 |Mar 18th, 2021|11.0.0.M2|
 
+Eclipse Collections 10.4
+-----------------------
+**Target: August 2020**
+
+Eclipse Collections 10.3
+-----------------------
+**Target: August 2020**
+
+Eclipse Collections 10.2
+-----------------------
+**Target: February 2020**
+
+Eclipse Collections 10.1
+-----------------------
+**Target: December 2019**
+
 Eclipse Collections 10.0
 -----------------------
 **Target: January 2019**
