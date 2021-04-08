@@ -6,8 +6,8 @@ Schedule Plan
 
 |Date|Milestone|
 |:---|:------- |
-|November 2nd, 2020|11.0.0.M1|
-|March 18th, 2021|11.0.0.M2|
+|Nov 2nd, 2020|11.0.0.M1|
+|Mar 18th, 2021|11.0.0.M2|
 
 Eclipse Collections 10.0
 -----------------------
