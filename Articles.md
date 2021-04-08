@@ -7,6 +7,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * Medium [The next 5 years for Eclipse Collections](https://donraab.medium.com/the-next-5-years-for-eclipse-collections-a1f3ce896c2c?source=friends_link&sk=9c250b7bcfc76635e2fe4bc568342d4f)
 * Medium [Eclipse Collections — 2020 Retrospective](https://pratha-sirisha.medium.com/eclipse-collections-2020-retrospective-1024651350d5)
 * DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections - Part 2](https://dzone.com/articles/jvm-advent-calendar-hidden-treasures-of-eclipse-co)
+* Medium [Primitive Set Operations in Eclipse Collections — Part 1](https://pratha-sirisha.medium.com/primitive-set-operations-in-eclipse-collections-b126c9121d15)
 * Java Magazine [The 25 greatest Java apps ever written](https://blogs.oracle.com/javamagazine/the-top-25-greatest-java-apps-ever-written)
 * Vogella Blog [NatTable + Eclipse Collections = Performance & Memory improvements ?](http://blog.vogella.com/2020/06/25/nattable-eclipse-collections-performance-memory-improvements/)
 * Medium [Eclipse Collections Now Supports Indirect Sorting of Primitive Lists](https://medium.com/javarevisited/eclipse-collections-now-supports-indirect-sorting-of-primitive-lists-e2447ca5dbc3)
