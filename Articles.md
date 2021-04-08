@@ -3,6 +3,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * Java Magazine [Java still rocks the finance industry](https://blogs.oracle.com/javamagazine/finance-quant-forex-java16)
 * My Developer Planet [How to Start Contributing to Open Source]()
 ## 2020
+* Medium [The next 5 years for Eclipse Collections](https://donraab.medium.com/the-next-5-years-for-eclipse-collections-a1f3ce896c2c?source=friends_link&sk=9c250b7bcfc76635e2fe4bc568342d4f)
 * Medium [Eclipse Collections — 2020 Retrospective](https://pratha-sirisha.medium.com/eclipse-collections-2020-retrospective-1024651350d5)
 * DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections - Part 2](https://dzone.com/articles/jvm-advent-calendar-hidden-treasures-of-eclipse-co)
 * Java Magazine [The 25 greatest Java apps ever written](https://blogs.oracle.com/javamagazine/the-top-25-greatest-java-apps-ever-written)
