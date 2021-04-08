@@ -11,7 +11,6 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * DEV.TO [Eclipse Collections now supports Triples](https://dev.to/brianverm/eclipse-collections-now-supports-triples-dkl)
 ## 2019
 * DEV.TO [Eclipse Collections - the features your collections need](https://dev.to/sendilkumarn/eclipse-collections-the-features-your-collections-need-400b)
-* DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections - Part 2](https://dzone.com/articles/jvm-advent-calendar-hidden-treasures-of-eclipse-co)
 * Baeldung: [Benchmark JDK Collections vs Eclipse Collections](https://www.baeldung.com/jdk-collections-vs-eclipse-collections)
 * Baeldung: [Primitive Collections in Eclipse Collections](https://www.baeldung.com/java-eclipse-primitive-collections)
 * DZone: [JVM Calendar: Hidden Treasures of Eclipse Collections - Part 1](https://dzone.com/articles/jvm-calendar-hidden-treasures-of-eclipse-collectio)
