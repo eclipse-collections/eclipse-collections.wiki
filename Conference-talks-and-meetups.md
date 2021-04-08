@@ -2,6 +2,7 @@ Before 2016, all talks covered GS Collections rather than Eclipse Collections. T
 Collections.
 
 ### 2020
+* Chicago JUG Meetup (Nov 2020) [Learn Java Features and Eclipse Collections APIs using Code Katas](https://www.youtube.com/watch?v=OPS-nnVZQqA&t=574s)
 * Chicago JUG Meetup (July 2020) [Live Coding with Eclipse Collections](https://www.youtube.com/watch?v=n4JsxQIq7Uc&t=16s)
 ### 2018
 * CodeOne 2018 in San Francisco (October 2018) [JVM.Languages.Compare(Java, Kotlin, Groovy, Scala)]
