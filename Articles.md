@@ -1,7 +1,8 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2021
 * Java Magazine [Java still rocks the finance industry](https://blogs.oracle.com/javamagazine/finance-quant-forex-java16)
-* My Developer Planet [How to Start Contributing to Open Source]()
+* Medium [Primitive Set Operations in Eclipse Collections — Part 2](https://pratha-sirisha.medium.com/primitive-set-operations-in-eclipse-collections-part-2-97cb8e8e5fc7)
+* My Developer Planet [How to Start Contributing to Open Source](https://mydeveloperplanet.com/2021/01/20/how-to-start-contributing-to-open-source/)
 ## 2020
 * Medium [The next 5 years for Eclipse Collections](https://donraab.medium.com/the-next-5-years-for-eclipse-collections-a1f3ce896c2c?source=friends_link&sk=9c250b7bcfc76635e2fe4bc568342d4f)
 * Medium [Eclipse Collections — 2020 Retrospective](https://pratha-sirisha.medium.com/eclipse-collections-2020-retrospective-1024651350d5)
