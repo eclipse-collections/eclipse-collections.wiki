@@ -1,4 +1,4 @@
-Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Hudson release build.
+Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Jenkins release build.
 
 The release workflow involves the below steps:
 1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
@@ -8,18 +8,18 @@ The release workflow involves the below steps:
 
 Once steps from 1 through 4 are done and complete then follow the below steps:
 
-5. Trigger Hudson Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch).
-6. Trigger Hudson Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
-7. Trigger Hudson Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
-8. Trigger Hudson Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
+5. Trigger Jenkins Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch).
+6. Trigger Jenkins Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
+7. Trigger Jenkins Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
+8. Trigger Jenkins Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
 9. [Publish to Maven Central](#publish-to-maven-central)
 10. [Publish Javadoc](#publish-javadoc)
  
-11. Trigger Hudson build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version).
+11. Trigger Jenkins build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version).
 
 ### Regular release from master
 
-##### Hudson Build: [release](https://ci.eclipse.org/collections/job/release/)
+##### Jenkins Build: [release](https://ci.eclipse.org/collections/job/release/)
 
 ###### Parameters 
 
@@ -34,7 +34,7 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.
 
 ### Service (patch) release from branch
 
-##### Hudson Build: [service-release](https://hudson.eclipse.org/collections/job/service-release/)
+##### Jenkins Build: [service-release](https://hudson.eclipse.org/collections/job/service-release/)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `7.
 4. Tag the previous commit, e.g. annotated tag `7.0.1`.
 
 ### Deploy artifacts to Sonatype for Maven Central
-#### Hudson Build: [deploy](https://ci.eclipse.org/collections/view/all/job/deploy/) build for the new tag.
+#### Jenkins Build: [deploy](https://ci.eclipse.org/collections/view/all/job/deploy/) build for the new tag.
 
 This build will invoke the steps below internally.
 1. Clone the annotated tag.
@@ -59,7 +59,7 @@ This build will invoke the steps below internally.
 4. Deploy to [Sonatype](https://oss.sonatype.org/#welcome)
 
 ### Publish artifacts to p2 Repo
-#### Hudson Build: [publish-p2-repo](https://ci.eclipse.org/collections/view/all/job/publish-p2-repo/) build for the new tag.
+#### Jenkins Build: [publish-p2-repo](https://ci.eclipse.org/collections/view/all/job/publish-p2-repo/) build for the new tag.
 
 This build will invoke the steps below internally.
 1. Clone the annotated tag.
@@ -69,7 +69,7 @@ This build will invoke the steps below internally.
 5. Move the zip artifact to the folder
 
 ### Create Javadoc
-#### Hudson Build: [Javadoc](https://hudson.eclipse.org/collections/job/javadoc/) build for the new tag.
+#### Jenkins Build: [Javadoc](https://hudson.eclipse.org/collections/job/javadoc/) build for the new tag.
 
 This build will invoke the steps below internally.
 1. Clone the annotated tag.
@@ -96,7 +96,7 @@ _You need permissions to perform this step. Refer to [How to get Sonatype Permis
 
 ### Start a new release version development (a.k.a. SNAPSHOT version)
 
-##### Hudson Build: [new-version](https://hudson.eclipse.org/collections/job/new-version/)
+##### Jenkins Build: [new-version](https://hudson.eclipse.org/collections/job/new-version/)
 
 ###### Parameters: 
 
