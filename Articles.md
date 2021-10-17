@@ -1,5 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2021
+* Medium [Into the Unknown](https://donraab.medium.com/into-the-unknown-2a5dc5bfcfb0?source=friends_link&sk=2b9b515c56ba1bc1ee872a7d7a7426b9)
 * Medium [Blog Series: The missing Java data structures no one ever told you about](https://medium.com/javarevisited/blog-series-the-missing-java-data-structures-no-one-ever-told-you-about-17f34cc4b7e2?source=friends_link&sk=9403ae8464ae3477bfc1e52119c1576d)
 * Medium [Filtering a Java Collection by type](https://medium.com/javarevisited/filtering-a-java-collection-by-type-7c1d611d0d95?source=friends_link&sk=b246480862ac5156fac4f5a07736201f)
 * Medium [I need an index with this List iteration method](https://medium.com/javarevisited/i-need-an-index-with-this-list-iteration-method-1e339fd55ed7?source=friends_link&sk=dd910dba1864d5067fa01b2a70651fa7)
