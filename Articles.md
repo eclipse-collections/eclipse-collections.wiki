@@ -1,5 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2021
+* Medium [Blog Series: The missing Java data structures no one ever told you about](https://medium.com/javarevisited/blog-series-the-missing-java-data-structures-no-one-ever-told-you-about-17f34cc4b7e2?source=friends_link&sk=9403ae8464ae3477bfc1e52119c1576d)
 * Medium [My 25 favorite methods from the Eclipse Collections API](https://medium.com/javarevisited/my-25-favorite-eclipse-collections-apis-a51589ee5c4a?source=friends_link&sk=4376b5fd10ccefe47c4f56905cc89846)
 * Java Magazine [Java still rocks the finance industry](https://blogs.oracle.com/javamagazine/finance-quant-forex-java16)
 * Medium [Primitive Set Operations in Eclipse Collections — Part 2](https://pratha-sirisha.medium.com/primitive-set-operations-in-eclipse-collections-part-2-97cb8e8e5fc7)
