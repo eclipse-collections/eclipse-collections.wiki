@@ -112,6 +112,6 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `8.
 
 ## How to get Sonatype Permissions
 
-1. Create an id in Sonatype by visiting the [Jira](#https://issues.sonatype.org/secure/Dashboard.jspa). Click on Sign up for Account.
+1. Create an id in Sonatype by visiting the [Jira](https://issues.sonatype.org/secure/Dashboard.jspa). Click on Sign up for Account.
 2. After you have created the id, ask another committer to raise a Jira to get permission. [Example](https://issues.sonatype.org/browse/OSSRH-28882)
 3. Once permissions are created you are set for [OSS Sonatype](https://oss.sonatype.org/#welcome)
