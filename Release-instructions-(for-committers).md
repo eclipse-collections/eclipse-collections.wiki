@@ -1,8 +1,9 @@
-Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by Jenkins release build.
+Eclipse Collections project follows [Semantic Versioning](http://semver.org/), as described in the [guidelines for contributing](https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md). You should not need to change version numbers in pom files. This is taken care of by the Jenkins release build.
 
 Pre-requisites 
+1. Prepare release notes ("RELEASE_NOTE_DRAFT.md") and create PR for review
 1. [Subscribe to PMC](https://accounts.eclipse.org/mailing-list/technology-pmc)
-2. [Sonatype Permissions](#how-to-get-sonatype-permissions)
+1. [Sonatype Permissions](#how-to-get-sonatype-permissions)
 
 The release workflow involves the below steps:
 1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
