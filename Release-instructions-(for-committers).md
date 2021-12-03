@@ -2,7 +2,7 @@ Eclipse Collections project follows [Semantic Versioning](http://semver.org/), a
 
 The release workflow involves the below steps:
 1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
-2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a bugzilla. [Example](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548717)
+2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a GitLab issue. [Example](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/110)
 3. Initiate PMC review by sending an email to PMC. [Example](https://www.eclipse.org/lists/technology-pmc/msg11143.html)
 4. Initiate IP review from the project page. It will create an IPZilla. [Example](https://dev.eclipse.org/ipzilla/show_bug.cgi)
 
