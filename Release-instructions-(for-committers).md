@@ -8,14 +8,15 @@ The release workflow involves the below steps:
 
 Once steps from 1 through 4 are done and complete then follow the below steps:
 
-5. Trigger Jenkins Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch).
+5. Trigger Jenkins Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch)
 6. Trigger Jenkins Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
 7. Trigger Jenkins Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
 8. Trigger Jenkins Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
 9. [Publish to Maven Central](#publish-to-maven-central)
 10. [Publish Javadoc](#publish-javadoc)
  
-11. Trigger Jenkins build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version).
+11. Trigger Jenkins build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version)
+12. [Publish release notes on GitHub](#publish-release-notes-on-GitHub)
 
 ### Regular release from master
 
@@ -109,6 +110,18 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `8.
 1. Clone `master` from GitHub.
 2. Update version number in the pom files, e.g. from `7.1.0` to `8.0.0-SNAPSHOT`.
 3. Commit and push the version number changes to `master`.
+
+### Publish Release Notes on GitHub 
+
+1. Open [releases page](https://github.com/eclipse/eclipse-collections/releases) on GitHub 
+2. Click on "Draft a new release" 
+3. Choose an existing tag (latest release)
+4. Add the release version or tag (example 11.0.0 or 10.4.0) for "Release title" 
+5. Copy raw contents from "RELEASE_NOTE_DRAFT.md" and paste them into the description box
+6. Review the changes (ensure formatting looks good, no typos, and release notes are accurate), click on "Save draft" 
+7. Preview changes from the [releases page](https://github.com/eclipse/eclipse-collections/releases)
+8. Click on the release version. Scroll down and click on "Publish release"
+
 
 ## How to get Sonatype Permissions
 
