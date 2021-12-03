@@ -5,7 +5,8 @@ Pre-requisites
 1. [Subscribe to PMC](https://accounts.eclipse.org/mailing-list/technology-pmc)
 1. [Sonatype Permissions](#how-to-get-sonatype-permissions)
 
-The release workflow involves the below steps:
+The release workflow involves the below steps:  
+_Reference: https://www.eclipse.org/projects/handbook/#release-review_
 1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
 2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a GitLab issue. [Example](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/110)
 3. Initiate PMC review by sending an email to PMC. [Example](https://www.eclipse.org/lists/technology-pmc/msg11143.html)
