@@ -1,3 +1,7 @@
+Eclipse Collections 11.1
+-----------------------
+**Target: July 2021**
+
 Eclipse Collections 11.0
 -----------------------
 **Target: October 2021**
