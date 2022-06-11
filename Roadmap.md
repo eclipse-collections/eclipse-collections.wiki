@@ -1,6 +1,7 @@
 Eclipse Collections 12.0
 -----------------------
 **Target: TBD**
+
 Note: This release will baseline on Java 11 for development. 
 
 Eclipse Collections 11.1
