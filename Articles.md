@@ -52,5 +52,3 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * - Chinese [[Part 1](http://www.infoq.com/cn/articles/gs-collections-examples-tutorial-part1)] [[Part 2](http://www.infoq.com/cn/articles/gs-collections-examples-tutorial-part2)] 
 * - Brazilian Portuguese [[Part 1](https://www.infoq.com/br/articles/GS-Collections-by-Example-1)] [[Part 2](https://www.infoq.com/br/articles/GS-Collections-by-Example-2)] 
 * - French [[Part 1](https://www.infoq.com/fr/articles/GS-Collections-by-Example-1)] [[Part 2](https://www.infoq.com/fr/articles/GS-Collections-by-Example-2)]
-## 2013
-* jClarity Interiew - Stalwarts in Tech series. [[interview](http://www.jclarity.com/2013/11/26/stalwarts-in-tech-an-interview-with-donald-raab-gs-collections-lead/)]
