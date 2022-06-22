@@ -50,6 +50,9 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * DZone: [Preposition Preference](https://dzone.com/articles/preposition-preference)
 ## 2017
 * InfoQ: The Java Evolution of Eclipse Collections [[English](https://www.infoq.com/articles/eclipse-collections)] [[Chinese](http://www.infoq.com/cn/articles/eclipse-collections)] [[Brazilian Portuguese](https://www.infoq.com/br/articles/eclipse-collections)]
+* Medium [The Occurrences of Occurrences](https://donraab.medium.com/the-occurrences-of-occurrences-859562d068b0?source=friends_link&sk=8ae33d109cb10d3ff08f68ea751245bc)
+* Medium [By yourself some time](https://medium.com/javarevisited/by-yourself-some-time-e16c0f488847?source=friends_link&sk=026096d953cc149db75435d095d58e36)
+* Medium [Preposition Preference](https://medium.com/javarevisited/preposition-preference-1f1c709b098b?source=friends_link&sk=c6086d0f5d5da60e8f18ebbfa7c911f7)
 ## 2016
 * InfoQ: Interview on the move of GS Collections to the Eclipse Foundation as Eclipse Collections [[English](https://www.infoq.com/news/2016/01/GS-Collections-Eclipse-Foundn)] [[Chinese](http://www.infoq.com/cn/news/2016/01/GS-Collections-Eclipse-Foundn)]
 ## 2014
