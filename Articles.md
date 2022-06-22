@@ -1,6 +1,13 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
 * [Eclipse Collections Tag](https://www.baeldung.com/tag/eclipse-collections/) on Baeldung
+* Medium [Should You Use ForEach or InjectInto in Eclipse Collections?](https://betterprogramming.pub/should-you-use-foreach-or-injectinto-in-eclipse-collections-5f7f791022e2?source=friends_link&sk=744665b752483b2fb9246e14f9ac0c12)
+* Medium [Smalltalk or Java? Why not both!](https://medium.com/javarevisited/smalltalk-or-java-why-not-both-5564abd17f1a?source=friends_link&sk=505c85c51e008ef310301f0cc8130eb3)
+* Medium [Map vs. Bag](https://medium.com/javarevisited/map-vs-bag-f4120623a6e3?source=friends_link&sk=3aadbe94a95ed2fcf723a324ed14dd0a)
+* Medium [Map vs. Multimap](https://medium.com/javarevisited/map-vs-multimap-6ea2b1b79de5?source=friends_link&sk=a8e62d0fbfc15276b11cc613586aad12)
+* Medium [Comparing my Smalltalk and Eclipse Collections Wordle Kata Solutions](https://donraab.medium.com/comparing-my-smalltalk-and-eclipse-collections-wordle-kata-solutions-4058ac7d8ca0?source=friends_link&sk=298d9ca861db2260f3a2ced35884085e)
+* Medium [The elusive and beautiful Java Method Reference](https://medium.com/javarevisited/the-elusive-and-beautiful-java-method-reference-97e566d2088b?source=friends_link&sk=362f57d971842ee90931a82b356fd2d2)
+* Medium [A Wordle JLDD Kata Challenge](https://medium.com/oracledevs/a-wordle-jldd-kata-challenge-b6fb1c89d8eb?source=friends_link&sk=0a8b6f949515cdc36fe7a7fff24097c6)
 * Medium [Haiku for Java using Text Blocks](https://medium.com/javarevisited/haiku-for-java-using-text-blocks-6b7862ccd067?source=friends_link&sk=b52fc20b49e4cd062a85ddc03cf5b385)
 ## 2021
 * Medium [Eclipse Collections 11.0 Released](https://donraab.medium.com/eclipse-collections-11-0-released-d14df63f5d1d?source=friends_link&sk=74bad1fcf0f384fba241041c8383502b)
