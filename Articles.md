@@ -3,6 +3,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * [Eclipse Collections Tag](https://www.baeldung.com/tag/eclipse-collections/) on Baeldung
 * Medium [Haiku for Java using Text Blocks](https://medium.com/javarevisited/haiku-for-java-using-text-blocks-6b7862ccd067?source=friends_link&sk=b52fc20b49e4cd062a85ddc03cf5b385)
 ## 2021
+* Medium [Eclipse Collections 11.0 Released](https://donraab.medium.com/eclipse-collections-11-0-released-d14df63f5d1d?source=friends_link&sk=74bad1fcf0f384fba241041c8383502b)
 * Medium [Into the Unknown](https://donraab.medium.com/into-the-unknown-2a5dc5bfcfb0?source=friends_link&sk=2b9b515c56ba1bc1ee872a7d7a7426b9)
 * Medium [Blog Series: The missing Java data structures no one ever told you about](https://medium.com/javarevisited/blog-series-the-missing-java-data-structures-no-one-ever-told-you-about-17f34cc4b7e2?source=friends_link&sk=9403ae8464ae3477bfc1e52119c1576d)
 * Medium [Filtering a Java Collection by type](https://medium.com/javarevisited/filtering-a-java-collection-by-type-7c1d611d0d95?source=friends_link&sk=b246480862ac5156fac4f5a07736201f)
