@@ -1,4 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
+## 2022
+* [Eclipse Collections Tag](https://www.baeldung.com/tag/eclipse-collections/) on Baeldung
 ## 2021
 * Medium [Into the Unknown](https://donraab.medium.com/into-the-unknown-2a5dc5bfcfb0?source=friends_link&sk=2b9b515c56ba1bc1ee872a7d7a7426b9)
 * Medium [Blog Series: The missing Java data structures no one ever told you about](https://medium.com/javarevisited/blog-series-the-missing-java-data-structures-no-one-ever-told-you-about-17f34cc4b7e2?source=friends_link&sk=9403ae8464ae3477bfc1e52119c1576d)
