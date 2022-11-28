@@ -1,5 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
+* Medium [Eclipse Collections 11.1 Released](https://medium.com/javarevisited/eclipse-collections-11-1-released-acca6905585a?source=friends_link&sk=901bc67401466f1d06bb9376f4b1dba2)
 * [Eclipse Collections Tag](https://www.baeldung.com/tag/eclipse-collections/) on Baeldung
 * Medium [Should You Use ForEach or InjectInto in Eclipse Collections?](https://betterprogramming.pub/should-you-use-foreach-or-injectinto-in-eclipse-collections-5f7f791022e2?source=friends_link&sk=744665b752483b2fb9246e14f9ac0c12)
 * Medium [Smalltalk or Java? Why not both!](https://medium.com/javarevisited/smalltalk-or-java-why-not-both-5564abd17f1a?source=friends_link&sk=505c85c51e008ef310301f0cc8130eb3)
