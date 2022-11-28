@@ -1,5 +1,6 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
+* Medium [Night of the Living Pet Kata](https://donraab.medium.com/night-of-the-living-pet-kata-70886ddc608c?source=friends_link&sk=c7a2acd3538a216b072d8503e2aa4eb2)
 * Medium [How I survived the “Surviving Open Source” keynote at IntelliJ IDEA Conf](https://donraab.medium.com/how-i-survived-the-surviving-open-source-keynote-at-intellij-idea-conf-694c4a889de?source=friends_link&sk=e9ed003cec383f116d9fe234187accb8)
 * Medium [How to create a case insensitive Bag using Eclipse Collections](https://medium.com/javarevisited/how-to-create-a-case-insensitive-bag-using-eclipse-collections-9dbc2495796c?source=friends_link&sk=df96e9389991c75b89ebf679f6c2a1cd)
 * Medium [How to create a deck of cards using Eclipse Collections](https://medium.com/javarevisited/how-to-create-a-deck-of-cards-using-eclipse-collections-d9838ac430b7?source=friends_link&sk=62484d420a69fc66d91e08366aa78798)
