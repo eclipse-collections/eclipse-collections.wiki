@@ -1,6 +1,8 @@
 Before 2016, all talks covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse 
 Collections.
-
+### 2022
+* IntelliJ IDEA Conf Keynote (Sep 2022) [Surviving Open Source](https://www.youtube.com/watch?v=SD7RnkUp5P4)
+* Pittsburgh JUG Meetup (May 2022) [Smalltalk or Java? Why not both!](https://www.youtube.com/watch?v=AgqBwd9W5n8)
 ### 2020
 * Chicago JUG Meetup (Nov 2020) [Learn Java Features and Eclipse Collections APIs using Code Katas](https://www.youtube.com/watch?v=OPS-nnVZQqA&t=574s)
 * JetBrains Technology Day (August 2020) [Do It Yourself: Collections](https://blog.jetbrains.com/idea/2020/08/jetbrains-technology-day-for-java-do-it-yourself-collections/)
