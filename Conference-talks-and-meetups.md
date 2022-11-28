@@ -3,6 +3,8 @@ Collections.
 ### 2022
 * IntelliJ IDEA Conf Keynote (Sep 2022) [Surviving Open Source](https://www.youtube.com/watch?v=SD7RnkUp5P4)
 * Pittsburgh JUG Meetup (May 2022) [Smalltalk or Java? Why not both!](https://www.youtube.com/watch?v=AgqBwd9W5n8)
+* JEP Café #10 (Feb 2022) [Leverage Java 17 New Features to Create Your Wordle Checker](https://www.youtube.com/watch?v=5--tDQIMqhY)
+* JEP Café #9 (Feb 2022) [Refactoring Java 8 code with Java 17 new features](https://www.youtube.com/watch?v=wW7uzc61tZ8&t=3s)
 ### 2020
 * Chicago JUG Meetup (Nov 2020) [Learn Java Features and Eclipse Collections APIs using Code Katas](https://www.youtube.com/watch?v=OPS-nnVZQqA&t=574s)
 * JetBrains Technology Day (August 2020) [Do It Yourself: Collections](https://blog.jetbrains.com/idea/2020/08/jetbrains-technology-day-for-java-do-it-yourself-collections/)
