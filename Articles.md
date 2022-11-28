@@ -1,5 +1,9 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
+* Medium [How to count a billion random ints using Eclipse Collections](https://medium.com/javarevisited/how-to-count-a-billion-random-ints-using-eclipse-collections-96e4315be4e0?source=friends_link&sk=d9b31b4bfd0f9b661d04c68f93fae65e)
+* Medium [How to initialize a static Map using Eclipse Collections](https://medium.com/javarevisited/how-to-initialize-a-static-map-using-eclipse-collections-3ea503e1d69d?source=friends_link&sk=0764477257f85b7c02afc776747e5542)
+* Medium [Hello World!](https://medium.com/javarevisited/hello-world-22b5c25fe0c3?source=friends_link&sk=8fa76c8df42e8302e5ce3ab73e1e455b)
+* Medium [Sending the open source library I created off to college](https://donraab.medium.com/sending-the-open-source-library-i-created-off-to-college-a398bba5e518?source=friends_link&sk=b3dcb2a4da864e38ee23e6705dae3bf2)
 * Medium [Eclipse Collections 11.1 Released](https://medium.com/javarevisited/eclipse-collections-11-1-released-acca6905585a?source=friends_link&sk=901bc67401466f1d06bb9376f4b1dba2)
 * [Eclipse Collections Tag](https://www.baeldung.com/tag/eclipse-collections/) on Baeldung
 * Medium [Should You Use ForEach or InjectInto in Eclipse Collections?](https://betterprogramming.pub/should-you-use-foreach-or-injectinto-in-eclipse-collections-5f7f791022e2?source=friends_link&sk=744665b752483b2fb9246e14f9ac0c12)
