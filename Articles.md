@@ -1,5 +1,7 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
+* Medium [How to initialize a Set using Eclipse Collections](https://donraab.medium.com/how-to-initialize-a-set-using-eclipse-collections-40952f343594?source=friends_link&sk=936db70b840b801a96a63a478670cb46)
+* Medium [Finding answers to the ultimate questions about Eclipse Collections](https://medium.com/javarevisited/finding-answers-to-the-ultimate-questions-about-eclipse-collections-a0f9953b8fa?source=friends_link&sk=9adbb10867bdbafd37bfab329dec6c25)
 * Medium [How to count a billion random ints using Eclipse Collections](https://medium.com/javarevisited/how-to-count-a-billion-random-ints-using-eclipse-collections-96e4315be4e0?source=friends_link&sk=d9b31b4bfd0f9b661d04c68f93fae65e)
 * Medium [How to initialize a static Map using Eclipse Collections](https://medium.com/javarevisited/how-to-initialize-a-static-map-using-eclipse-collections-3ea503e1d69d?source=friends_link&sk=0764477257f85b7c02afc776747e5542)
 * Medium [Hello World!](https://medium.com/javarevisited/hello-world-22b5c25fe0c3?source=friends_link&sk=8fa76c8df42e8302e5ce3ab73e1e455b)
