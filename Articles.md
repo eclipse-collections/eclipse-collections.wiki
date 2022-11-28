@@ -1,5 +1,8 @@
 Before 2016, all articles covered GS Collections rather than Eclipse Collections. The material is relevant to Eclipse Collections.
 ## 2022
+* Medium [How I survived the “Surviving Open Source” keynote at IntelliJ IDEA Conf](https://donraab.medium.com/how-i-survived-the-surviving-open-source-keynote-at-intellij-idea-conf-694c4a889de?source=friends_link&sk=e9ed003cec383f116d9fe234187accb8)
+* Medium [How to create a case insensitive Bag using Eclipse Collections](https://medium.com/javarevisited/how-to-create-a-case-insensitive-bag-using-eclipse-collections-9dbc2495796c?source=friends_link&sk=df96e9389991c75b89ebf679f6c2a1cd)
+* Medium [How to create a deck of cards using Eclipse Collections](https://medium.com/javarevisited/how-to-create-a-deck-of-cards-using-eclipse-collections-d9838ac430b7?source=friends_link&sk=62484d420a69fc66d91e08366aa78798)
 * Medium [How to initialize a Set using Eclipse Collections](https://donraab.medium.com/how-to-initialize-a-set-using-eclipse-collections-40952f343594?source=friends_link&sk=936db70b840b801a96a63a478670cb46)
 * Medium [Finding answers to the ultimate questions about Eclipse Collections](https://medium.com/javarevisited/finding-answers-to-the-ultimate-questions-about-eclipse-collections-a0f9953b8fa?source=friends_link&sk=9adbb10867bdbafd37bfab329dec6c25)
 * Medium [How to count a billion random ints using Eclipse Collections](https://medium.com/javarevisited/how-to-count-a-billion-random-ints-using-eclipse-collections-96e4315be4e0?source=friends_link&sk=d9b31b4bfd0f9b661d04c68f93fae65e)
