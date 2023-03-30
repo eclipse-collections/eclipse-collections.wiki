@@ -4,6 +4,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
   * [Part 1](https://donraab.medium.com/getting-started-with-eclipse-collections-part-1-d5ba0098465f?source=friends_link&sk=adf22dc70cb22558651e791e82e5d46f) - Downloading Eclipse Collections and creating collection
   * [Part 2](https://donraab.medium.com/getting-started-with-eclipse-collections-part-2-43f9f05a46ae?source=friends_link&sk=4736504869baa8a1088609ec5ff5fa09) - Adding items to and removing items from collections
   * [Part 3](https://donraab.medium.com/getting-started-with-eclipse-collections-part-3-e74286b01435?source=friends_link&sk=325726d0e5ff273e989b82a8e640fd02) - Converting between Collection types
+* Medium [Finding a Diamond in the Eclipse Collections Repo](https://medium.com/@rzrobin213/finding-a-diamond-in-the-eclipse-collections-repo-2afb60d4e44)
 ## 2022
 * Medium [Year End Reflections of Eclipse Collections](https://donraab.medium.com/year-end-reflections-of-eclipse-collections-6a24859a2c50?source=friends_link&sk=62bf5e926e3fdf7d8d1758a8da2aee27)
 * Medium [Make or append me a String](https://medium.com/javarevisited/make-or-append-me-a-string-c654f247373a?source=friends_link&sk=af3d1a8d7b647369ce376dedab2efbeb)
