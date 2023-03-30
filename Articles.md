@@ -5,6 +5,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
   * [Part 2](https://donraab.medium.com/getting-started-with-eclipse-collections-part-2-43f9f05a46ae?source=friends_link&sk=4736504869baa8a1088609ec5ff5fa09) - Adding items to and removing items from collections
   * [Part 3](https://donraab.medium.com/getting-started-with-eclipse-collections-part-3-e74286b01435?source=friends_link&sk=325726d0e5ff273e989b82a8e640fd02) - Converting between Collection types
 ## 2022
+* Medium [Year End Reflections of Eclipse Collections](https://donraab.medium.com/year-end-reflections-of-eclipse-collections-6a24859a2c50?source=friends_link&sk=62bf5e926e3fdf7d8d1758a8da2aee27)
 * Medium [Make or append me a String](https://medium.com/javarevisited/make-or-append-me-a-string-c654f247373a?source=friends_link&sk=af3d1a8d7b647369ce376dedab2efbeb)
 * Medium [Night of the Living Pet Kata](https://donraab.medium.com/night-of-the-living-pet-kata-70886ddc608c?source=friends_link&sk=c7a2acd3538a216b072d8503e2aa4eb2)
 * Medium [How I survived the “Surviving Open Source” keynote at IntelliJ IDEA Conf](https://donraab.medium.com/how-i-survived-the-surviving-open-source-keynote-at-intellij-idea-conf-694c4a889de?source=friends_link&sk=e9ed003cec383f116d9fe234187accb8)
