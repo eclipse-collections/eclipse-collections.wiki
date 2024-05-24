@@ -51,7 +51,7 @@ Before 2016, all articles covered GS Collections rather than Eclipse Collections
 * Medium [Primitive Set Operations in Eclipse Collections — Part 1](https://pratha-sirisha.medium.com/primitive-set-operations-in-eclipse-collections-b126c9121d15)
 * Medium [Exception Handling in Eclipse Collections](https://medium.com/javarevisited/exception-handling-in-eclipse-collections-9e37a68fc6a9?source=friends_link&sk=d85db7c8823b282619559405b986f2dd)
 * Java Magazine [The 25 greatest Java apps ever written](https://blogs.oracle.com/javamagazine/the-top-25-greatest-java-apps-ever-written)
-* Vogella Blog [NatTable + Eclipse Collections = Performance & Memory improvements ?](http://blog.vogella.com/2020/06/25/nattable-eclipse-collections-performance-memory-improvements/)
+* Vogella Blog [NatTable + Eclipse Collections = Performance & Memory improvements ?](https://vogella.com/blog/nattable-eclipse-collections-performance-memory-improvements/)
 * Medium [Eclipse Collections Now Supports Indirect Sorting of Primitive Lists](https://medium.com/javarevisited/eclipse-collections-now-supports-indirect-sorting-of-primitive-lists-e2447ca5dbc3)
 * DEV.TO [Eclipse Collections now supports Triples](https://dev.to/brianverm/eclipse-collections-now-supports-triples-dkl)
 ## 2019
