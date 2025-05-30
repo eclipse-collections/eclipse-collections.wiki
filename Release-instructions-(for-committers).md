@@ -10,7 +10,7 @@ _Reference: https://www.eclipse.org/projects/handbook/#release-review_
 1. Create a release in [project page](https://projects.eclipse.org/projects/technology.collections)
 2. Send an email to EMC to create the release review, make it public and schedule a review. [Example](https://www.eclipse.org/lists/collections-dev/msg00045.html). They will create a GitLab issue. [Example](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/110)
 3. Initiate PMC review by sending an email to PMC. [Example](https://www.eclipse.org/lists/technology-pmc/msg11143.html)
-4. Initiate IP review from the project page. It will create an IPZilla. [Example](https://dev.eclipse.org/ipzilla/show_bug.cgi)
+4. Initiate IP review from [here](https://www.eclipse.org/projects/handbook/#ip-request). It will create an IPZilla. [Example](https://dev.eclipse.org/ipzilla/show_bug.cgi)
 
 Once steps from 1 through 4 are done and complete then follow the below steps:
 
