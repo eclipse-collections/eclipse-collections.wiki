@@ -14,15 +14,24 @@ _Reference: https://www.eclipse.org/projects/handbook/#release-review_
 
 Once steps from 1 through 4 are done and complete then follow the below steps:
 
-5. Trigger Jenkins Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch)
-6. Trigger Jenkins Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
-7. Trigger Jenkins Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
-8. Trigger Jenkins Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
-9. [Publish to Maven Central](#publish-to-maven-central)
-10. [Publish Javadoc](#publish-javadoc)
+5. Update p2 versions: [Update p2 versions](#Update-p2-versions)
+6. Trigger Jenkins Release build. Refer to one of the variants of the release: [Regular Release](#regular-release-from-master), [Service Release](#service-patch-release-from-branch)
+7. Trigger Jenkins Deploy builds to push to Sonatype: [Sonatype Deploy](#deploy-artifacts-to-sonatype-for-maven-central)
+8. Trigger Jenkins Deploy builds to publish artifacts to p2 Repo: [Publish p2 Repo](#publish-artifacts-to-p2-repo)
+9. Trigger Jenkins Javadoc builds to create Javadoc: [Javadoc](#create-javadoc)
+10. [Publish to Maven Central](#publish-to-maven-central)
+11. [Publish Javadoc](#publish-javadoc)
  
-11. Trigger Jenkins build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version)
-12. [Publish release notes on GitHub](#publish-release-notes-on-GitHub)
+12. Trigger Jenkins build for the new version: [Start a new release](#start-a-new-release-version-development-aka-snapshot-version)
+13. [Publish release notes on GitHub](#publish-release-notes-on-GitHub)
+
+### Update p2 versions
+
+Set the version which will be published to Maven Central that you want to consume and integrate into the p2 repository. This version needs to be changed every time you do a release. So every time a new milestone or release version is published and you want to provide the matching p2 update site, the update needs to be done. This _needs_ to be done before triggering the release builds as we create a tag on GitHub and the entire release happens from that tag.
+
+- https://github.com/eclipse-collections/eclipse-collections/blob/master/p2-feature/pom.xml#L46
+- https://github.com/eclipse-collections/eclipse-collections/blob/master/p2-feature/pom.xml#L51
+
 
 ### Regular release from master
 
@@ -116,6 +125,13 @@ This build will invoke the steps below internally (assuming `NEW_VERSION` is `8.
 1. Clone `master` from GitHub.
 2. Update version number in the pom files, e.g. from `7.1.0` to `8.0.0-SNAPSHOT`.
 3. Commit and push the version number changes to `master`.
+4. Update version to `{version}-SNAPSHOT` version needed for the p2 version formatting. Basically the p2 build parent pom version. You can stick here with the current 12.0.0-SNAPSHOT, as 12.0.0 is the upcoming release. Once that is done and you do the update for the next release (bugfix or minor) you need to update the version part once. There are three locations to update the snapshot.
+
+    - https://github.com/eclipse-collections/eclipse-collections/blob/master/p2-feature/pom.xml#L15
+    - https://github.com/eclipse-collections/eclipse-collections/blob/master/p2-feature/org.eclipse.collections.feature/pom.xml#L18
+    - https://github.com/eclipse-collections/eclipse-collections/blob/master/p2-feature/org.eclipse.collections.repository/pom.xml#L18
+
+
 
 ### Publish Release Notes on GitHub 
 
