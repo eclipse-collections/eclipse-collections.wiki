@@ -2,7 +2,7 @@ image::https://github.com/eclipse/eclipse-collections/blob/master/artwork/eclips
 == First time setup
 
 . Fork from the main project. We use the master branch in this example. +
-**Link**: https://github.com/eclipse/eclipse-collections
+**Link**: https://github.com/eclipse-collections/eclipse-collections
 
 . Copy this forked repository's link. Usually, this contains your account name. +
 Example: https://github.com/<username>/eclipse-collections.git
@@ -13,7 +13,7 @@ Example: https://github.com/<username>/eclipse-collections.git
 `*cd eclipse-collections*` +
 
 . Configure *upstream* remote +
-`*git remote add upstream https://github.com/eclipse/eclipse-collections.git*`
+`*git remote add upstream https://github.com/eclipse-collections/eclipse-collections.git*`
 
 . Fetch contents from remote +
 `*git fetch --all*`
@@ -32,7 +32,7 @@ is not discussed below.
 . Commit and push changes to fork +
 `*git commit --message "My commit message as per guidelines" --signoff*` +
 `*git push*` 
- .. https://github.com/eclipse/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
+ .. https://github.com/eclipse-collections/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
  .. If a Github issue exists that this PR is fixing, add "Fixes #<issue>" or "Resolves #<issue>" at the end of the commit message, or on a new line. You don't have to create a new issue just to close it with a PR. A PR is an issue (they share a namespace / sequence number).
 
 . When you're ready for the pull request, 
