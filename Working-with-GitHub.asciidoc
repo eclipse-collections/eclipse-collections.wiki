@@ -34,6 +34,8 @@ is not discussed below.
 `*git push*` 
  .. https://github.com/eclipse-collections/eclipse-collections/blob/master/CONTRIBUTING.md#commit-messages[Link] to commit message guidelines. +
  .. If a Github issue exists that this PR is fixing, add "Fixes #<issue>" or "Resolves #<issue>" at the end of the commit message, or on a new line. You don't have to create a new issue just to close it with a PR. A PR is an issue (they share a namespace / sequence number).
+ .. You can also add a trailer to the commit with `--trailer`. For example: +
+`*git commit --message "My commit message as per guidelines" --signoff --trailer "Assisted-by: Claude:Opus4.8"*`
 
 . When you're ready for the pull request, 
 .. Sync your fork (See step 1) 
